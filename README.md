@@ -137,7 +137,7 @@ exist, switch its **Enabled** off in config.
 | **Settings Channel** | `settings_channel` | Whose aggregate carries the settings | `control_settings` |
 | **Confirm Timeout (s)** | `confirm_timeout_s` | How long a command may wait for the reported state | `120` |
 | **Timezone** | `timezone` | IANA timezone for "today" | `Australia/Brisbane` |
-| **Subscription** | `dv_proc_subscriptions` | Channels that invoke the app | `io_state`, `ui_cmds`, `io_commands` |
+| **Subscription** | `dv_proc_subscriptions` | Channels that invoke the app | `io_state:onmessagecreate`, `ui_cmds`, `io_commands` |
 | **Schedule** | `dv_proc_schedules` | Periodic refresh of run hours, timeouts and the linked device | `rate(5 minutes)` |
 | **Devices** | `dv_proc_extended_permissions` | Other devices this app may read: add the linked tank or pump device here | none |
 | **Position** | `dv_app_position` | Hidden. Where the app sits on the device page; smaller is higher | `20` |

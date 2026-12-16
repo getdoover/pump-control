@@ -428,7 +428,7 @@ class PumpControlConfig(config.Schema):
     )
 
     subscription = ManySubscriptionConfig(
-        default=["io_state", "ui_cmds", "io_commands"],
+        default=["io_state:onmessagecreate", "ui_cmds", "io_commands"],
         description=(
             "Channels that invoke this app: the channels in the input paths, "
             "ui_cmds for the buttons, and the Command Channel for controller replies."
